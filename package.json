@@ -47,9 +47,9 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.0",
-    "@remotion/bundler": "^4.0.512",
+    "@remotion/bundler": "^4.0.549",
     "@remotion/player": "^4.0.512",
-    "@remotion/renderer": "^4.0.512",
+    "@remotion/renderer": "^4.0.549",
     "adm-zip": "^0.6.1",
     "ajv": "^8.17.1",
     "ajv-formats": "^3.0.1",
